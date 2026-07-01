@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --accent: #6C63FF;
+  --accent2: #FF6584;
+  --bg: #ffffff;
+  --bg2: #f5f5ff;
+  --card: #ffffff;
+  --text: #111827;
+  --muted: #6B7280;
+  --border: #E5E7EB;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; overflow-x: hidden; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-12px); }
+}
+@keyframes gradient-x {
+  0%, 100% { background-position: 0% 50%; }
+  50%       { background-position: 100% 50%; }
+}
+
+.fade-up  { animation: fadeUp 0.7s ease both; }
+.floating { animation: float 4s ease-in-out infinite; }
+.grad-text {
+  background: linear-gradient(135deg, #6C63FF, #FF6584, #43CBFF);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gradient-x 4s ease infinite;
+}
